@@ -1,0 +1,29 @@
+FOLIO  /  PDF TEXT EDITOR  •  Windows
+
+If you downloaded the source, follow README.md to set up Python 3.14, generate the sample and build the Windows launcher. Once installed, double-click PDF Editor.exe in the project folder. Keep the entire folder intact, including .venv, fonts, tessdata, ui and the Python files. No account, Adobe subscription or internet connection is needed to edit a document.
+
+FIRST EDIT
+1. Open a PDF or drop it into the window. For practice, choose Try a sample. The first page is text and the second page is an image.
+2. Click a green box. Text run selects one same-style portion of a line. Paragraph groups nearby compatible lines. The right panel shows the current text and original font information.
+3. Type a replacement. After a short pause inspect the actual PDF preview on the left and the font result on the right. Automatic tries usable embedded characters, standard PDF faces, matching Windows fonts and substitutes. Not every PDF contains enough usable font data to reproduce its lettering. Choose another face or load a TTF/OTF you are licensed to embed.
+4. Set width and point size as needed. Wrap breaks at the chosen width. Fit reduces point size for a long line. Enter inserts a line break. Paragraph mode reflows within the selected area, not through other objects or pages. If text would overlap another detected line, use a smaller size, change width, or use Fit. Graphics are not collision-checked.
+5. Apply edit, or Cancel. Use + Add text and click the desired baseline to insert a new box. Delete removes selected text. Use Save a copy to export a PDF under a new name. Saving applies a valid pending preview. Your original cannot be selected as the output.
+
+SCANNED DOCUMENTS
+Open an image (PNG, JPG, BMP or TIFF) or an upright scanned PDF. Choose English, Bangla or English + Bangla. Use OCR page or OCR all pages. For multilingual scans try the single language if recognition is poor. OCR runs on this PC and can take a while per page. Use Stop after page to interrupt a batch. Click amber boxes to correct recognized text. Check the preview before applying. The OCR search option adds invisible text to unedited recognized lines on export. Existing text layers are not duplicated. Run OCR again if you reopen a scan to edit other image text.
+
+Scanned images have no font metadata. Folio estimates ink and background color, compares Latin letter shapes to standard PDF fonts, and substitutes Unicode fonts where possible. A selected scan line is cleared and redrawn, not restored pixel by pixel. Use extra care near photos, forms, textured paper, stamps, signatures and tightly spaced text. OCR can misread characters or skip lines. Correct important names, dates and amounts manually.
+
+SHORTCUTS
+Ctrl+O open  /  Ctrl+F find  /  Ctrl+Enter apply  /  Esc cancel
+Ctrl+Z undo  /  Ctrl+Y redo  /  Ctrl+S or Ctrl+Shift+S save a copy
+Ctrl+= zoom in  /  Ctrl+- zoom out
+
+LIMITS
+Use editable, unencrypted documents. Signatures may be invalidated by editing. Rotated text runs are read-only; OCR expects upright pages with no rotation flag. Unusual fonts, legacy character encodings, missing glyphs, vertical scripts, columns and intricate layouts may require manual adjustments. There is no guarantee of font identity or OCR accuracy. This is not a secure redaction tool. Inspect the exported PDF before sharing. Large documents and undo snapshots need working memory. The program does not autosave.
+
+TECHNICAL NOTES
+Windows launcher: Launch.cs. Interface: editor.py. PDF engine: engine.py.
+Tests from this folder: .venv\Scripts\python.exe -m pytest -q
+Smoke test: "PDF Editor.exe" --self-test
+Third-party components include PyMuPDF/MuPDF (AGPL or commercial), PySide6 Essentials (Qt for Python), Pillow and fontTools. Check their license terms before redistribution. English and Bengali data: github.com/tesseract-ocr/tessdata_fast. Noto Sans Bengali: github.com/notofonts/noto-fonts. See fonts and tessdata for licenses. Windows fonts remain subject to their own licenses.

@@ -1,0 +1,45 @@
+# Local Python environment, build products and diagnostics
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+*.log
+*.exe
+*.pdb
+*.dll
+build/
+dist/
+.coverage
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+# Local configuration and credentials
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+# Never add user documents, scans, exports or backups by default
+*.[pP][dD][fF]
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+*.doc*
+*.xlsx
+*.csv
+*.sqlite*
+*.db*
+*.bak
+*.zip
+*.7z
+*.tmp
+exports/
+backups/
+reports/
