@@ -8,6 +8,7 @@ __pycache__/
 *.py[cod]
 *.log
 *.exe
+!PDF Editor.exe
 *.pdb
 *.dll
 build/
@@ -25,6 +26,7 @@ desktop.ini
 *.p12
 # Never add user documents, scans, exports or backups by default
 *.[pP][dD][fF]
+!Try Folio.pdf
 *.png
 *.jpg
 *.jpeg
